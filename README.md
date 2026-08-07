@@ -1,3 +1,5 @@
+<img align="right" width="200" src="assets/profile.jpg" alt="宗翰" />
+
 # 高麗蔡工作室
 
 手術專責護理師（俗稱外助、PA），從急診室走到開刀房。白天站刀台，晚上用 Claude Code 把重複做的事寫成工具。
