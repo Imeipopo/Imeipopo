@@ -1,4 +1,4 @@
-# 高麗蔡工作室
+# 高立蔡工作室
 
 手術專責護理師（俗稱外助、PA），從急診室走到開刀房。白天站刀台，晚上用 Claude Code 把重複做的事寫成工具。
 
@@ -15,7 +15,7 @@
 
 ## 寫作
 
-[**高麗蔡工作室**](https://blog.happyjay18.org) —— 一邊學、一邊做、一邊記下來的地方。主寫 Claude Code 教學，專門寫給**完全沒碰過終端機的初學者**：每個步驟都講清楚，不假設你已經懂什麼。
+[**高立蔡工作室**](https://blog.happyjay18.org) —— 一邊學、一邊做、一邊記下來的地方。主寫 Claude Code 教學，專門寫給**完全沒碰過終端機的初學者**：每個步驟都講清楚，不假設你已經懂什麼。
 
 ### Claude Code 入門系列
 
@@ -44,7 +44,7 @@
 
 ## 找我
 
-[![Blog](https://img.shields.io/badge/Blog-高麗蔡工作室-4c8bf5?labelColor=333333&style=flat)](https://blog.happyjay18.org)
+[![Blog](https://img.shields.io/badge/Blog-高立蔡工作室-4c8bf5?labelColor=333333&style=flat)](https://blog.happyjay18.org)
 [![GitHub](https://img.shields.io/badge/GitHub-Imeipopo-333333?logo=github&style=flat)](https://github.com/Imeipopo)
 
 如果這些工具或文章幫你省下一點時間，去看看部落格就是最好的回饋。
